@@ -2,6 +2,50 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-30)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`b5c0672`](https://github.com/stdlib-js/stdlib/commit/b5c067256d6d911e3a2162bb90c38c6d7076f97a) - **fix:** return last code point for single code unit strings [(#17837)](https://github.com/stdlib-js/stdlib/pull/17837) _(by Abhay Siri A M)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   Abhay Siri A M
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.1.2">
 
 ## 0.1.2 (2026-02-01)
